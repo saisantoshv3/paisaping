@@ -7,3 +7,4 @@ local.properties
 *.apk
 PaisaPing-*.png
 PaisaPing-demo.mp4
+.DS_Store

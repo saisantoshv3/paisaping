@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">PaisaPing</string>
+    <string name="spent_today">Spent today, in payments up to ₹500</string>
+    <string name="summary">%1$s today · %2$s this month</string>
+    <string name="setup_title">Turn on payment tracking</string>
+    <string name="setup_body">Allow notification access so PaisaPing can tell you when you pay from your UPI and bank apps. Other notifications are ignored, and your payment list stays on this phone.\n\nTo catch the most payments, register your email with your bank and keep Gmail notifications on. Banks must still email you about payments up to ₹500.\n\nIf the switch is greyed out: open Settings, Apps, PaisaPing, tap the ⋮ menu, then “Allow restricted settings”.</string>
+    <string name="grant">Allow notification access</string>
+    <string name="speak">Speak each payment aloud</string>
+    <string name="apps">Add another bank or payment app</string>
+    <string name="choose_apps">Also read payments from</string>
+    <string name="save">Save</string>
+    <string name="empty">No payments yet. They appear here as they happen, or tap the mic and say “I paid 40 rupees for tea”.</string>
+    <string name="ask_hint">How much did I spend today?</string>
+    <string name="mic">Speak</string>
+    <string name="reply">“%1$s”\n%2$s</string>
+    <string name="voice_sample">I will tell you each time you pay 500 rupees or less.</string>
+    <string name="no_recogniser">This phone has no speech recognition. Type your question instead.</string>
+    <string name="no_voice">This phone has no text-to-speech voice. Install one in Settings.</string>
+    <string name="paid">Paid</string>
+    <string name="added_by_you">Added by you</string>
+    <string name="removed_app">Removed app</string>
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="delete_message">This removes it from PaisaPing only. It can’t be undone.</string>
+    <string name="delete">Delete</string>
+</resources>
