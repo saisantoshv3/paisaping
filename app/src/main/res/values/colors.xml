@@ -1,0 +1,10 @@
+<resources>
+    <color name="paper">#F4F6F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#14213D</color>
+    <color name="ink_soft">#55617A</color>
+    <color name="accent">#1F4FBF</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="line">#DDE2EA</color>
+    <color name="icon_background">#1F4FBF</color>
+</resources>

@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:fitsSystemWindows="true" android:background="@color/paper">
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:divider="@color/line" android:dividerHeight="1dp"
+        android:headerDividersEnabled="false" />
+    <TextView android:id="@+id/reply" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/surface" android:paddingHorizontal="20dp" android:paddingTop="14dp"
+        android:textColor="@color/ink" android:textSize="16sp" android:lineSpacingExtra="3dp"
+        android:accessibilityLiveRegion="polite" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/surface" android:gravity="center_vertical" android:padding="12dp">
+        <EditText android:id="@+id/ask" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:minHeight="48dp" android:hint="@string/ask_hint"
+            android:imeOptions="actionSend" android:inputType="text" android:importantForAutofill="no"
+            android:textColor="@color/ink" android:textColorHint="@color/ink_soft" android:textSize="16sp" />
+        <ImageButton android:id="@+id/mic" android:layout_width="60dp" android:layout_height="60dp"
+            android:layout_marginStart="12dp" android:background="@drawable/mic_button"
+            android:src="@drawable/ic_mic" android:contentDescription="@string/mic" />
+    </LinearLayout>
+</LinearLayout>
